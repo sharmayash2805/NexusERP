@@ -1,0 +1,361 @@
+{
+  "users": [
+    {
+      "id": "USR-01",
+      "name": "Yash Sharma",
+      "email": "plant.admin@dalmiacement.com",
+      "role": "PLANT_ADMIN",
+      "plant_unit": "DCBL-RGP UNIT 01"
+    },
+    {
+      "id": "USR-02",
+      "name": "Rajesh Mohanty",
+      "email": "do.officer@dalmiacement.com",
+      "role": "DO_OFFICER",
+      "plant_unit": "DCBL-RGP UNIT 01"
+    },
+    {
+      "id": "USR-03",
+      "name": "Gurmeet Singh (Kalinga Logistics)",
+      "email": "fleet@kalingatrans.in",
+      "role": "TRANSPORTER",
+      "plant_unit": "DCBL-RGP UNIT 01"
+    }
+  ],
+  "customers": [
+    {
+      "id": "CUST-001",
+      "name": "Eastern Builders Consortium Ltd",
+      "category": "TRADE",
+      "tier1_sold_to": "Eastern Builders Consortium - HQ Kolkata (Code 700012)",
+      "tier2_ship_to": "Rourkela Sector-4 Hub Site (Code 769004)",
+      "tier3_unloading_point": "Bay-3 Cement Silo Hopper, Steel Plant Peripheral",
+      "region_code": "1100",
+      "credit_limit": 15000000,
+      "available_credit": 12450000,
+      "gstin": "21AABCE8921R1ZZ"
+    },
+    {
+      "id": "CUST-002",
+      "name": "Dalmia Cuttack Central Depot",
+      "category": "DEPOT",
+      "tier1_sold_to": "Dalmia Cement Regional Logistics - Bhubaneswar Central",
+      "tier2_ship_to": "Cuttack Khapuria Industrial Estate Depot #4",
+      "tier3_unloading_point": "Covered Rail Siding Bay 1-A",
+      "region_code": "1100",
+      "credit_limit": 50000000,
+      "available_credit": 48000000,
+      "gstin": "21AABCD1000R1ZP"
+    },
+    {
+      "id": "CUST-003",
+      "name": "L&T Infrastructure (Biju Expressway Package 3)",
+      "category": "INSTITUTIONAL",
+      "tier1_sold_to": "Larsen & Toubro Ltd - Heavy Civil Infra Division",
+      "tier2_ship_to": "Biju Expressway Camp Mile 142, Sambalpur",
+      "tier3_unloading_point": "Batching Plant Silo Unit 2 (Concrete Paving Zone)",
+      "region_code": "1100",
+      "credit_limit": 30000000,
+      "available_credit": 21500000,
+      "gstin": "21AAACL0140P1ZT"
+    },
+    {
+      "id": "CUST-004",
+      "name": "Bengal Ocean Shipping & Export Corp",
+      "category": "EXPORT",
+      "tier1_sold_to": "Bengal Ocean Trade Linkages, Haldia Dock Office",
+      "tier2_ship_to": "Mongla Port Terminal Berth #6 (In Transit to Bangladesh)",
+      "tier3_unloading_point": "Bulk Clinker Vessel Hold #2",
+      "region_code": "1011",
+      "credit_limit": 25000000,
+      "available_credit": 18000000,
+      "gstin": "19AAECB4412E1ZQ"
+    },
+    {
+      "id": "CUST-005",
+      "name": "M/s Kalinga Trans-Logistics (Transporter as Customer)",
+      "category": "TRANSPORTER",
+      "tier1_sold_to": "Kalinga Logistics Corp (Carrier Ledger ID TRN-902)",
+      "tier2_ship_to": "DCBL Rajgangpur Plant Security Gate 2 Salvage Yard",
+      "tier3_unloading_point": "Transit Damage Inspection Bay",
+      "region_code": "1100",
+      "credit_limit": 2000000,
+      "available_credit": 1850000,
+      "gstin": "21AAACK9988L1Z9"
+    }
+  ],
+  "materials": [
+    {
+      "id": "MAT-FG-01",
+      "code": "FG-OPC53",
+      "name": "OPC 53 Grade Cement",
+      "category": "FG",
+      "current_stock_tonnes": 320,
+      "safety_threshold_tonnes": 200,
+      "unit_price": 5800,
+      "unit": "Tonnes",
+      "description": "High-strength Ordinary Portland Cement (80% Clinker, 15% Gypsum, 5% Additives)"
+    },
+    {
+      "id": "MAT-FG-02",
+      "code": "FG-PPC",
+      "name": "PPC Cement (Portland Pozzolana)",
+      "category": "FG",
+      "current_stock_tonnes": 280,
+      "safety_threshold_tonnes": 250,
+      "unit_price": 5200,
+      "unit": "Tonnes",
+      "description": "High durability fly-ash blended cement (65% Clinker, 30% Fly Ash, 5% Gypsum)"
+    },
+    {
+      "id": "MAT-FG-03",
+      "code": "FG-SPEC",
+      "name": "Specialty Slag Cement",
+      "category": "FG",
+      "current_stock_tonnes": 150,
+      "safety_threshold_tonnes": 100,
+      "unit_price": 7100,
+      "unit": "Tonnes",
+      "description": "Marine & aggressive chemical resistant cement (75% Clinker, 20% Slag, 5% Gypsum)"
+    },
+    {
+      "id": "MAT-SFG-01",
+      "code": "SFG-CLK",
+      "name": "High Alumina Clinker",
+      "category": "SFG",
+      "current_stock_tonnes": 450,
+      "safety_threshold_tonnes": 300,
+      "unit_price": 3400,
+      "unit": "Tonnes",
+      "description": "Rotary kiln nodular product. 1T Clinker requires 1.4T Limestone."
+    },
+    {
+      "id": "MAT-SFG-02",
+      "code": "SFG-RML",
+      "name": "Raw Meal (Homogenized)",
+      "category": "SFG",
+      "current_stock_tonnes": 600,
+      "safety_threshold_tonnes": 400,
+      "unit_price": 1800,
+      "unit": "Tonnes",
+      "description": "Fine ground limestone & clay blend ready for preheater kiln"
+    },
+    {
+      "id": "MAT-SFG-03",
+      "code": "SFG-SLR",
+      "name": "Slurry Mixture",
+      "category": "SFG",
+      "current_stock_tonnes": 500,
+      "safety_threshold_tonnes": 300,
+      "unit_price": 1200,
+      "unit": "Tonnes",
+      "description": "Wet process mineral suspension"
+    },
+    {
+      "id": "MAT-RAW-01",
+      "code": "RAW-LST",
+      "name": "High-Grade Limestone",
+      "category": "RAW",
+      "current_stock_tonnes": 920,
+      "safety_threshold_tonnes": 500,
+      "unit_price": 650,
+      "unit": "Tonnes",
+      "description": "Crushed sedimentary rock >85% CaCO3 from captive Rajgangpur quarries"
+    },
+    {
+      "id": "MAT-RAW-02",
+      "code": "RAW-GYP",
+      "name": "Mineral Gypsum (CaSO4·2H2O)",
+      "category": "RAW",
+      "current_stock_tonnes": 180,
+      "safety_threshold_tonnes": 120,
+      "unit_price": 1450,
+      "unit": "Tonnes",
+      "description": "Retarder agent for regulating cement flash set"
+    },
+    {
+      "id": "MAT-RAW-03",
+      "code": "RAW-FLY",
+      "name": "Processed Fly Ash (Class F)",
+      "category": "RAW",
+      "current_stock_tonnes": 210,
+      "safety_threshold_tonnes": 180,
+      "unit_price": 480,
+      "unit": "Tonnes",
+      "description": "Siliceous byproduct sourced from NTPC Talcher super thermal station"
+    }
+  ],
+  "vendors": [
+    {
+      "id": "VND-01",
+      "name": "Rourkela Mineral Corridors Pvt Ltd",
+      "material_supplied": "Limestone",
+      "lead_time_hours": 4,
+      "price_per_tonne": 640,
+      "reliability_score": 97,
+      "location": "Kuarmunda Mines, Sundergarh"
+    },
+    {
+      "id": "VND-02",
+      "name": "NTPC Talcher Thermal Sourcing Grid",
+      "material_supplied": "Fly Ash",
+      "lead_time_hours": 6,
+      "price_per_tonne": 460,
+      "reliability_score": 99,
+      "location": "Talcher Power Corridor, Angul"
+    },
+    {
+      "id": "VND-03",
+      "name": "Paradip Port Chemical & Gypsum Corp",
+      "material_supplied": "Gypsum",
+      "lead_time_hours": 8,
+      "price_per_tonne": 1420,
+      "reliability_score": 94,
+      "location": "Paradip Port Mineral Terminal"
+    },
+    {
+      "id": "VND-04",
+      "name": "Sundargarh Allied Mining Co.",
+      "material_supplied": "Limestone",
+      "lead_time_hours": 6,
+      "price_per_tonne": 670,
+      "reliability_score": 88,
+      "location": "Lanjiberna Outcrop Block"
+    }
+  ],
+  "transporters_fleet": [
+    {
+      "id": "FLT-001",
+      "transporter_name": "Kalinga Logistics Express",
+      "vehicle_no": "OD-14-AX-9921",
+      "rfid_tag": "RFID-DCBL-8801",
+      "capacity_tonnes": 40,
+      "status": "AVAILABLE",
+      "current_gate_stage": "YARDGATE_IN",
+      "rfid_latency_ms": 12
+    },
+    {
+      "id": "FLT-002",
+      "transporter_name": "Kalinga Logistics Express",
+      "vehicle_no": "OD-14-BZ-4412",
+      "rfid_tag": "RFID-DCBL-8802",
+      "capacity_tonnes": 40,
+      "status": "AVAILABLE",
+      "current_gate_stage": "YARDGATE_IN",
+      "rfid_latency_ms": 18
+    },
+    {
+      "id": "FLT-003",
+      "transporter_name": "Utkal Heavy Haulers",
+      "vehicle_no": "OD-09-E-7761",
+      "rfid_tag": "RFID-DCBL-8803",
+      "capacity_tonnes": 50,
+      "status": "AVAILABLE",
+      "current_gate_stage": "YARDGATE_IN",
+      "rfid_latency_ms": 15
+    },
+    {
+      "id": "FLT-004",
+      "transporter_name": "Mahanadi Freightlines",
+      "vehicle_no": "OD-05-AA-1209",
+      "rfid_tag": "RFID-DCBL-8804",
+      "capacity_tonnes": 20,
+      "status": "AVAILABLE",
+      "current_gate_stage": "YARDGATE_IN",
+      "rfid_latency_ms": 22
+    },
+    {
+      "id": "FLT-005",
+      "transporter_name": "Kalinga Logistics Express",
+      "vehicle_no": "OD-14-CC-3390",
+      "rfid_tag": "RFID-DCBL-8805",
+      "capacity_tonnes": 40,
+      "status": "AVAILABLE",
+      "current_gate_stage": "YARDGATE_IN",
+      "rfid_latency_ms": 14
+    },
+    {
+      "id": "FLT-006",
+      "transporter_name": "Utkal Heavy Haulers",
+      "vehicle_no": "WB-29-C-1109",
+      "rfid_tag": "RFID-DCBL-8806",
+      "capacity_tonnes": 50,
+      "status": "AVAILABLE",
+      "current_gate_stage": "YARDGATE_IN",
+      "rfid_latency_ms": 16
+    },
+    {
+      "id": "FLT-007",
+      "transporter_name": "Eastern Interstate Carriers",
+      "vehicle_no": "JH-05-BQ-5511",
+      "rfid_tag": "RFID-DCBL-8807",
+      "capacity_tonnes": 40,
+      "status": "AVAILABLE",
+      "current_gate_stage": "YARDGATE_IN",
+      "rfid_latency_ms": 19
+    },
+    {
+      "id": "FLT-008",
+      "transporter_name": "Mahanadi Freightlines",
+      "vehicle_no": "OD-05-BC-8941",
+      "rfid_tag": "RFID-DCBL-8808",
+      "capacity_tonnes": 20,
+      "status": "AVAILABLE",
+      "current_gate_stage": "YARDGATE_IN",
+      "rfid_latency_ms": 15
+    },
+    {
+      "id": "FLT-009",
+      "transporter_name": "Kalinga Logistics Express",
+      "vehicle_no": "OD-14-DD-9102",
+      "rfid_tag": "RFID-DCBL-8809",
+      "capacity_tonnes": 40,
+      "status": "AVAILABLE",
+      "current_gate_stage": "YARDGATE_IN",
+      "rfid_latency_ms": 17
+    },
+    {
+      "id": "FLT-010",
+      "transporter_name": "Utkal Heavy Haulers",
+      "vehicle_no": "WB-29-F-7622",
+      "rfid_tag": "RFID-DCBL-8810",
+      "capacity_tonnes": 50,
+      "status": "AVAILABLE",
+      "current_gate_stage": "YARDGATE_IN",
+      "rfid_latency_ms": 20
+    }
+  ],
+  "sales_orders": [],
+  "production_jobs": [],
+  "purchase_orders": [],
+  "shipments_loads": [],
+  "agent_audit_logs": [],
+  "damage_claims": [
+    {
+      "id": "CLM-FICO-001",
+      "claim_number": "DCBL/FICO/TRN/2026/041",
+      "transporter_id": "CUST-005",
+      "transporter_name": "Kalinga Logistics Express",
+      "vehicle_no": "OD-14-AX-9921",
+      "load_id": "LOAD-RGP-2026-0004",
+      "damage_type": "WET_BAGS",
+      "damaged_tonnes": 4.5,
+      "recovery_amount_inr": 26100,
+      "status": "SETTLED_FICO",
+      "created_at": "2026-10-16T19:45:13.846Z"
+    },
+    {
+      "id": "CLM-FICO-002",
+      "claim_number": "DCBL/FICO/TRN/2026/042",
+      "transporter_id": "CUST-005",
+      "transporter_name": "Utkal Heavy Haulers",
+      "vehicle_no": "OD-09-E-7761",
+      "load_id": "LOAD-RGP-2026-0009",
+      "damage_type": "BURST_IN_TRANSIT",
+      "damaged_tonnes": 2,
+      "recovery_amount_inr": 10400,
+      "status": "RECOVERED_FROM_FREIGHT",
+      "created_at": "2026-10-17T19:45:13.846Z"
+    }
+  ]
+}

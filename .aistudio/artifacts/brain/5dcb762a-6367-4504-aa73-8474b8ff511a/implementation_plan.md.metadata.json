@@ -1,0 +1,6 @@
+{
+  "summary": "Architectural implementation plan for NexusFlow SCM:\n1. Top expandable slide-down drawer for the interactive Architecture & User Guide.\n2. Complete sample data induction with transparent breakdown of entities and generation mechanics.\n3. Strict role-tailored workspaces that dynamically transform layout and permissions for Plant Admin, DO Officer, and Fleet Transporter.\n4. Interactive Authentication Modal with 1-click sample credentials (including Admin credentials).\n5. Comprehensive evaluation of real-world DCBL internship upgradations (Rake Rail logistics, Alternative Fuel telemetry, Ultrasonic Silo Radars, Biometric e-POD).\n6. Strict 2025 timestamping across all dates, invoices, and system logs.",
+  "updatedAt": "2026-10-18T21:28:38.055509073Z",
+  "requestFeedback": true,
+  "userFacing": true
+}

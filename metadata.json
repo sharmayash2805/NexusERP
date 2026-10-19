@@ -1,0 +1,6 @@
+{
+  "name": "NexusERP: Autonomous SAP MM-PP-SD & TMS Orchestrator",
+  "description": "Enterprise autonomous supply chain orchestrator modeled after Dalmia Cement Rajgangpur Unit, bridging SAP ERP (SD, PP, MM) and Blue Yonder TMS via multi-agent AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
