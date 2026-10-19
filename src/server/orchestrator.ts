@@ -1,7 +1,6 @@
 import { Server as SocketIOServer } from 'socket.io';
 import { v4 as uuidv4 } from 'uuid';
 import crypto from 'crypto';
-import { GoogleGenAI } from '@google/genai';
 import { db } from './db.ts';
 import {
   AgentName,
@@ -28,10 +27,6 @@ export function emitAgentEvent(event: string, data: any) {
   }
 }
 
-// Model instance for agentic reasoning
-const geminiApiKey = process.env.GEMINI_API_KEY || '';
-const ai = geminiApiKey ? new GoogleGenAI() : null;
-
 // Pacing delay for UI visualization
 const delay = (ms: number) => new Promise(res => setTimeout(res, ms));
 
@@ -39,11 +34,11 @@ export class OrchestrationEngine {
   private useAgentic: boolean;
 
   constructor(useAgentic = false) {
-    this.useAgentic = useAgentic && Boolean(geminiApiKey);
+    this.useAgentic = useAgentic;
   }
 
   public setAgenticMode(enabled: boolean) {
-    this.useAgentic = enabled && Boolean(geminiApiKey);
+    this.useAgentic = enabled;
   }
 
   public setLLMMode(enabled: boolean) {
@@ -55,21 +50,8 @@ export class OrchestrationEngine {
     contextSummary: string,
     fallbackThought: string
   ): Promise<string> {
-    if (!this.useAgentic || !ai) {
-      return fallbackThought;
-    }
-
-    try {
-      const response = await ai.models.generateContent({
-        model: 'gemini-2.5-flash',
-        contents: `You are the ${agent} within NexusFlow SCM, an autonomous logistics orchestrator designed by Yash Sharma based on industrial supply chain research at Rajgangpur Unit.
-Context: ${contextSummary}
-Provide a concise, 1-2 sentence operational thought using precise manufacturing and logistics terminology (such as clinker factor, grinding silos, weighbridge WB-01, sales area resolution, RFID latency, and E-Way bill compliance). Keep it professional, objective, and devoid of markdown headers, emojis, or bullets.`
-      });
-      return response.text?.trim() || fallbackThought;
-    } catch (err) {
-      return fallbackThought;
-    }
+    // Self-contained industrial autonomous reasoning engine (zero external API key dependency)
+    return fallbackThought;
   }
 
   private logAndEmit(

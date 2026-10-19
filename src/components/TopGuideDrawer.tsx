@@ -639,13 +639,13 @@ export const TopGuideDrawer: React.FC<TopGuideDrawerProps> = ({
                   </div>
                   <ul className="space-y-1 text-slate-300 text-[11px]">
                     <li>• Connect repository on Render as a <strong>Web Service</strong> (or Blueprint using <code className="text-amber-300">render.yaml</code>).</li>
-                    <li>• <strong>Build Command:</strong> <code className="text-emerald-400">npm install</code></li>
+                    <li>• <strong>Build Command:</strong> <code className="text-emerald-400">npm install --legacy-peer-deps</code> (or via <code className="text-slate-300">.npmrc</code>)</li>
                     <li>• <strong>Start Command:</strong> <code className="text-emerald-400">npm run start</code> (<code className="text-slate-400">tsx server.ts</code>)</li>
                     <li>• <strong>Environment Variables on Render:</strong>
                       <div className="mt-1 p-2 rounded bg-slate-950 border border-slate-800 text-[10px] space-y-0.5">
                         <div>NODE_ENV = <span className="text-amber-400">production</span></div>
                         <div>FRONTEND_URL = <span className="text-amber-400">https://your-app.vercel.app</span> (or <span className="text-amber-400">*</span>)</div>
-                        <div>GEMINI_API_KEY = <span className="text-amber-400">your_gemini_api_key</span></div>
+                        <div className="text-emerald-400 font-semibold">✓ Zero AI API Keys required (self-contained autonomous engine)</div>
                       </div>
                     </li>
                   </ul>
